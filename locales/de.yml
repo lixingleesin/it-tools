@@ -208,11 +208,6 @@ tools:
       Berechnet einen hashbasierten Nachrichtenauthentifizierungscode (HMAC)
       unter Verwendung eines geheimen Schlüssels und deiner bevorzugten
       Hash-Funktion.
-  bip39-generator:
-    title: BIP39-Passphrasengenerator
-    description: >-
-      Generiere BIP39-Passphrasen aus vorhandener oder zufälliger Mnemonik oder
-      erhalte die Mnemonik aus der Passphrase.
   base64-file-converter:
     title: Base64-Dateikonverter
     description: Konvertiere Strings, Dateien oder Bilder in ihre Base64-Repräsentation.
